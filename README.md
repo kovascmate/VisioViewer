@@ -138,6 +138,20 @@ a nézegetőben és a `--engine` kapcsolóval kézzel is választható motor.
 dotnet build -c Release
 ```
 
+### Kiadási csomag (zip) egy paranccsal
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\Build-Release.ps1
+```
+
+Eredmény: `publish\VisioViewer-<verzió>-win-x64.zip` (+ `.sha256`) – benne a `VisioViewer.exe`,
+a `vsd2pdf.exe` (egyfájlos, **self-contained**: a célgépen semmit nem kell telepíteni), a hordozható
+LibreOffice, a licencfájlok és egy rövid `OLVASSEL.txt`. A verziószám a `src\Directory.Build.props`
+fájlban állítható. `-FrameworkDependent` kapcsolóval kisebb exe-k készülnek, de akkor a célgépen
+kell a .NET 8 Desktop Runtime.
+
+### Kézi publikálás
+
 Kész, másolható program készítése – a `dotnet publish` **automatikusan a kimenet mellé másolja
 a `libreoffice\` mappát** (kikapcsolható: `-p:BundleLibreOffice=false`):
 
