@@ -1,0 +1,28 @@
+<Project>
+
+  <!--
+    dotnet publish: copies the portable LibreOffice (repo\libreoffice, created by
+    tools\Get-PortableLibreOffice.ps1) next to the published exe, so the program runs on
+    machines without any LibreOffice installation. During normal builds nothing is copied:
+    the program finds repo\libreoffice by searching the parent folders of bin\...
+  -->
+  <PropertyGroup>
+    <PortableLibreOfficeDir>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\libreoffice'))</PortableLibreOfficeDir>
+    <BundleLibreOffice Condition="'$(BundleLibreOffice)' == ''">true</BundleLibreOffice>
+  </PropertyGroup>
+
+  <Target Name="CopyPortableLibreOffice" AfterTargets="Publish"
+          Condition="'$(OutputType)' != 'Library' And '$(BundleLibreOffice)' == 'true'">
+    <Warning Condition="!Exists('$(PortableLibreOfficeDir)\program\soffice.exe')"
+             Text="Nincs hordozható LibreOffice ($(PortableLibreOfficeDir)). Futtasd: powershell -ExecutionPolicy Bypass -File tools\Get-PortableLibreOffice.ps1" />
+    <ItemGroup Condition="Exists('$(PortableLibreOfficeDir)\program\soffice.exe')">
+      <_PortableLoFile Include="$(PortableLibreOfficeDir)\**\*" />
+    </ItemGroup>
+    <Message Importance="high" Condition="'@(_PortableLoFile)' != ''"
+             Text="Hordozható LibreOffice másolása: $(PublishDir)libreoffice" />
+    <Copy SourceFiles="@(_PortableLoFile)"
+          DestinationFiles="@(_PortableLoFile->'$(PublishDir)libreoffice\%(RecursiveDir)%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" />
+  </Target>
+
+</Project>

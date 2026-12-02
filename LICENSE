@@ -1,0 +1,90 @@
+VisioViewer – Licenc / License
+Copyright (c) 2026 kovascmate. Minden jog fenntartva. / All rights reserved.
+
+==============================================================================
+MAGYAR
+==============================================================================
+
+1. Nem üzleti felhasználás – szabad
+   Bárki ingyenesen használhatja, másolhatja, módosíthatja és terjesztheti a
+   szoftvert (forráskódot és lefordított változatot is) NEM ÜZLETI célra,
+   például magáncélra, tanulásra, oktatásra, kutatásra, vagy nonprofit
+   szervezetben, az alábbi feltételekkel:
+   a) a fenti szerzői jogi megjegyzést és ezt a licencet minden példányban,
+      illetve a szoftver jelentős részét tartalmazó minden műben meg kell
+      tartani;
+   b) a módosított változatokon fel kell tüntetni, hogy módosítva lettek;
+   c) a továbbadott példányokra is ugyanez a licenc vonatkozik.
+
+2. Üzleti felhasználás – csak előzetes írásbeli engedéllyel
+   Üzleti felhasználásnak minősül különösen:
+   - a szoftver (vagy annak módosított változata, illetve része) használata
+     gazdasági társaság, egyéni vállalkozó vagy más, bevételszerző
+     tevékenységet folytató szervezet működése során;
+   - beépítése fizetős vagy bevételt termelő termékbe, szolgáltatásba;
+   - értékesítése, bérbeadása vagy díj ellenében nyújtott szolgáltatás
+     (pl. konvertálás, üzemeltetés, támogatás) keretében való felhasználása.
+   Üzleti felhasználás KIZÁRÓLAG a szerző előzetes, írásbeli engedélyével
+   megengedett. Engedélyt a projekt GitHub oldalán nyitott Issue-ban lehet
+   kérni („Üzleti felhasználási engedély kérése” sablon), a tervezett
+   felhasználás rövid leírásával. A szerző az engedélyt indoklás nélkül
+   megtagadhatja, illetve feltételekhez kötheti.
+
+3. Harmadik féltől származó komponensek
+   A szoftver a LibreOffice programot használhatja, amely NEM része ennek a
+   licencnek; arra a saját licence (Mozilla Public License 2.0 és mások)
+   vonatkozik. Lásd: THIRD-PARTY-NOTICES.md.
+
+4. Felelősség kizárása
+   A SZOFTVER „ADOTT ÁLLAPOTÁBAN” KERÜL RENDELKEZÉSRE, BÁRMIFÉLE KIFEJEZETT
+   VAGY VÉLELMEZETT GARANCIA NÉLKÜL, IDEÉRTVE TÖBBEK KÖZÖTT A FORGALMAZHATÓSÁGRA,
+   AZ ADOTT CÉLRA VALÓ ALKALMASSÁGRA ÉS A JOGTISZTASÁGRA VONATKOZÓ GARANCIÁT.
+   A SZERZŐ SEMMILYEN ESETBEN NEM FELEL SEMMILYEN KÁRÉRT VAGY MÁS
+   KÖVETELÉSÉRT, AMELY A SZOFTVERBŐL, ANNAK HASZNÁLATÁBÓL VAGY EGYÉB
+   KEZELÉSÉBŐL ERED.
+
+5. Minden, a jelen licencben kifejezetten meg nem adott jog a szerzőt illeti.
+   Eltérés esetén a magyar nyelvű változat az irányadó.
+
+==============================================================================
+ENGLISH
+==============================================================================
+
+1. Non-commercial use – permitted
+   Anyone may use, copy, modify and distribute the software (in source or
+   compiled form) free of charge for NON-COMMERCIAL purposes, such as personal
+   use, learning, education, research, or use within a non-profit
+   organisation, provided that:
+   a) the above copyright notice and this license are retained in all copies
+      and in any work containing a substantial portion of the software;
+   b) modified versions are clearly marked as modified;
+   c) redistributed copies are subject to this same license.
+
+2. Commercial use – only with prior written permission
+   Commercial use includes in particular:
+   - using the software (or a modified version or part of it) in the
+     operations of a company, sole trader or any other revenue-generating
+     organisation;
+   - incorporating it into a paid or revenue-generating product or service;
+   - selling or renting it, or using it to provide services for a fee
+     (e.g. conversion, hosting, support).
+   Commercial use is permitted ONLY with the prior written permission of the
+   author. Permission can be requested by opening an Issue on the project's
+   GitHub page (template "Commercial use permission request"), briefly
+   describing the intended use. The author may refuse permission without
+   giving reasons or may grant it subject to conditions.
+
+3. Third-party components
+   The software may use LibreOffice, which is NOT covered by this license and
+   is subject to its own license (Mozilla Public License 2.0 and others).
+   See THIRD-PARTY-NOTICES.md.
+
+4. Disclaimer of warranty and liability
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+5. All rights not expressly granted in this license are reserved by the
+   author. In case of any discrepancy, the Hungarian version prevails.
